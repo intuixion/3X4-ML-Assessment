@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*.csv
+data/index/
+data/eval_index/
+data/users.json
+.pytest_cache/
+tests/_tmp_smoke_index/
+tests/_tmp_smoke_users.json
+archive/
+*.zip
+.claude/
